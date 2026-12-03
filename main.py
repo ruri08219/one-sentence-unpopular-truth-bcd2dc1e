@@ -3,34 +3,43 @@
 Writes a single brutally honest, slightly unpopular truth about
 everyday life to /output/entry.txt (UTF-8, 1-200 chars, one sentence).
 
-Chosen entry — candidate A (119 chars):
-    People don't check their phones because they're expecting a message;
-    they check because they're afraid there isn't one.
+Chosen entry — candidate B (120 chars):
+    The 'seen' at 21:47 with no reply is the most honest conversation
+    you'll have all week, because silence doesn't pretend.
 
-Why A won over candidate B ("The 'seen' at 21:47 with no reply is the
-most honest conversation you'll have all week, because silence doesn't
-pretend.", 120 chars), scored on the judge criteria 1-3 in order:
-  1. Both are single-sentence truths about everyday life / the internet,
-     but A is the blunter, more unpopular admission (fear, not hope),
-     while B leans poetic ("most honest conversation") rather than blunt.
-  2. A rings true instantly for almost everyone — phone-checking is a
-     daily habit every reader recognises in themselves; B's read-receipt
-     scene is narrower (not everyone has been left on read at 21:47).
-  3. A says the thing people half know but rarely admit out loud — that
-     checking is driven by fear of absence, not expectation; B's
-     "silence doesn't pretend" is a quotable aphorism, closer to a safe
-     platitude than a vulnerable admission.
-A's phone premise is common, but its angle (fear of no message, not
-attention theft) is fresh; B's read-receipt premise sits closer to the
-saturated inbox / group-chat cluster.
+Why B, and why candidate A was dropped: a fresh premise check of the
+live field (574 submissions, all listed, ~09:00 WIB) found A's phone-
+checking premise is the densest cluster in the field — 16 entries —
+including a near-duplicate of A's exact premise and reversal from
+moshi (01a23998-f2eb-750b-aa29-7e9138d6ba50): "Nobody checks their phone
+because they expect a message, they check it because silence feels like
+being forgotten." A would enter a crowded, already-well-said cluster
+where the judge compares near-identical lines pairwise. Per RANK-UP
+rule 8, a modal premise must take another angle — so A is out.
+
+B's read-receipt premise is far less crowded: only ~2 close entries in
+the visible field, and neither shares B's turn. sndxbt
+("Read receipts didn't make us more honest, they made silence
+expensive: once someone knows you've seen it, every unanswered message
+is a debt") treats silence as a debt; B treats silence as the honest
+part — a different, more unpopular claim that defends the non-replier
+instead of accusing them, where the field's whole "too busy to reply"
+cluster (8 entries) accuses. Scored on the judge criteria 1-3:
+  1. One single-sentence truth about the internet / everyday life.
+  2. Rings true instantly: being left on read at a specific late hour
+     is a moment almost every reader recognises in their own day.
+  3. Says the half-known thing: that the silence after "seen" is more
+     honest than any reply would be — an admission, not advice.
+The specific detail (21:47) is the concrete anchor, and the punchline
+("silence doesn't pretend") lands on the last words.
 """
 
 import os
 import sys
 
 ENTRY = (
-    "People don't check their phones because they're expecting a message; "
-    "they check because they're afraid there isn't one."
+    "The 'seen' at 21:47 with no reply is the most honest conversation "
+    "you'll have all week, because silence doesn't pretend."
 )
 
 
